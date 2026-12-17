@@ -112,6 +112,14 @@ h1 .hl { background: linear-gradient(90deg, #fff, #6ee7b7); -webkit-background-c
 .fsoc { display: inline-flex; align-items: center; gap: 6px; }
 .fsoc a.li, .fsoc a.fb { display: inline-grid; place-items: center; width: 32px; height: 32px; border-radius: 8px; color: #fff; }
 .fsoc a.li { background: #0a66c2; } .fsoc a.fb { background: #1877f2; }
+.gsoc { display: inline-flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+.gsoc .gl { color: #d1fae5; font-weight: 600; margin-right: 4px; }
+.gsoc a { display: inline-grid; place-items: center; width: 32px; height: 32px; border-radius: 8px; color: #fff; }
+.gsoc a:hover, .fsoc a:hover { filter: brightness(1.15); }
+.gsoc a.gw { background: linear-gradient(135deg, #0ea5e9, #2563eb); }
+.gsoc a.li { background: #0a66c2; } .gsoc a.fb { background: #1877f2; }
+.gsoc a.gg { background: conic-gradient(from -45deg, #ea4335 0 25%, #fbbc05 0 50%, #34a853 0 75%, #4285f4 0); }
+footer .wrap { align-items: center; }
 .quick { background: rgba(255,255,255,.08); border: 1px solid rgba(255,255,255,.18); border-radius: 12px; padding: 20px; backdrop-filter: blur(6px); }
 .quick h3 { margin: 0 0 12px; font-size: 13px; letter-spacing: .08em; text-transform: uppercase; color: #a7f3d0; }
 .quick dl { margin: 0; display: grid; gap: 10px; }
@@ -491,6 +499,12 @@ footer a { color: #6ee7b7; text-decoration: none; }
 <footer>
   <div class="wrap">
     <span>© 2026 Asad Abbas · CA Finalist, ICAP</span>
+    <span class="gsoc"><span class="gl">Grashie Technologix</span>
+      <a class="gw" href="https://grashietechnologix.com" target="_blank" rel="noopener" aria-label="Grashie Technologix website" title="Website"><i class="fa-solid fa-globe"></i></a>
+      <a class="li" href="https://www.linkedin.com/company/107357107/" target="_blank" rel="noopener" aria-label="Grashie Technologix on LinkedIn" title="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+      <a class="fb" href="https://www.facebook.com/profile.php?id=61576356329937" target="_blank" rel="noopener" aria-label="Grashie Technologix on Facebook" title="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+      <a class="gg" href="https://www.google.com/maps/search/?api=1&amp;query=Grashie%20Technologix&amp;query_place_id=ChIJk3ZbXQcDGTkR1Dwfr2d4_1E" target="_blank" rel="noopener" aria-label="Grashie Technologix on Google" title="Google Business"><i class="fa-brands fa-google"></i></a>
+    </span>
     <span class="fsoc"><a href="#top">Back to top &#8593;</a><a class="li" href="https://www.linkedin.com/in/asad-abbas-4ab10b3a5/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a><a class="fb" href="https://www.facebook.com/profile.php?id=100044320830366" target="_blank" rel="noopener" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a></span>
   </div>
 </footer>
